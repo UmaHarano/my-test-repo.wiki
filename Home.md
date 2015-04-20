@@ -158,5 +158,4 @@ The following are known issues or limitations with the ArcGIS Pro 1.1 SDK Beta r
 * [API Reference online](http://pro.arcgis.com/en/pro-app/beta/sdk/api-reference/)
 * <a href="http://pro.arcgis.com/en/pro-app/beta/sdk/" target="_blank">ArcGIS Pro SDK (pro.arcgis.com)</a>
 * [arcgis-pro-sdk-community-samples](http://github.com/Esri/arcgis-pro-sdk-community-samples)
-* ArcGIS Pro SDK Icons
 * [FAQ](FAQ)
