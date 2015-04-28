@@ -4,4 +4,4 @@ Extend ArcGIS Pro with the ArcGIS Pro SDK for .NET, available at the 1.1 Beta re
 ![link-image](http://pro.arcgis.com/en/pro-app/img/pro-sdk-download.jpg)
 
 
-![gh-page](https://github.com/UmaHarano/my-test-repo/blob/gh-pages/images/BookmarkListShows.png "gh-page")
+![gh-page](https://raw.githubusercontent.com/UmaHarano/my-test-repo/gh-pages/images/BookmarkListShows.png "gh-page")
