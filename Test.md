@@ -3,6 +3,6 @@ Extend ArcGIS Pro with the ArcGIS Pro SDK for .NET, available at the 1.1 Beta re
 
 ![my-image]
 
-![Download][my-image]
+![alt text][my-image]
 
-[my-image]: http://pro.arcgis.com/en/pro-app/img/pro-sdk-download.jpg
+[my-image]: http://pro.arcgis.com/en/pro-app/img/pro-sdk-download.jpg "Download"
